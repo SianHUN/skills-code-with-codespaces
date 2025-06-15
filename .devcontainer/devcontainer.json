@@ -1,0 +1,8 @@
+{
+  // Name this config
+  "name": "Codespace for Skills!",
+  // Base codespace image is OK
+  "image": "mcr.microsoft.com/vscode/devcontainers/universal:latest",
+  "remoteUser": "codespace",
+  "overrideCommand": false
+}
